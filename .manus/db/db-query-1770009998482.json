@@ -1,0 +1,9 @@
+{
+  "query": "\nALTER TABLE users ADD COLUMN IF NOT EXISTS phone VARCHAR(20);\nALTER TABLE users ADD COLUMN IF NOT EXISTS firstName VARCHAR(255);\nALTER TABLE users ADD COLUMN IF NOT EXISTS lastName VARCHAR(255);\nALTER TABLE users ADD COLUMN IF NOT EXISTS profilePictureUrl TEXT;\nALTER TABLE users ADD COLUMN IF NOT EXISTS kycStatus ENUM('pending', 'approved', 'rejected') DEFAULT 'pending';\nALTER TABLE users ADD COLUMN IF NOT EXISTS accountStatus ENUM('active', 'inactive', 'suspended') DEFAULT 'active';\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2k1KrCPHUqnjvgV.root --database XAnre55vKtWezyvEM9HfWd --execute \nALTER TABLE users ADD COLUMN IF NOT EXISTS phone VARCHAR(20);\nALTER TABLE users ADD COLUMN IF NOT EXISTS firstName VARCHAR(255);\nALTER TABLE users ADD COLUMN IF NOT EXISTS lastName VARCHAR(255);\nALTER TABLE users ADD COLUMN IF NOT EXISTS profilePictureUrl TEXT;\nALTER TABLE users ADD COLUMN IF NOT EXISTS kycStatus ENUM('pending', 'approved', 'rejected') DEFAULT 'pending';\nALTER TABLE users ADD COLUMN IF NOT EXISTS accountStatus ENUM('active', 'inactive', 'suspended') DEFAULT 'active';\n",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 4899
+}
