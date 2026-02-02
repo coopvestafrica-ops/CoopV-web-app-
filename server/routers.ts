@@ -18,6 +18,35 @@ export const appRouter = router({
         success: true,
       } as const;
     }),
+    register: publicProcedure
+      .input(
+        z.object({
+          email: z.string().email(),
+          phone: z.string(),
+          password: z.string().min(8),
+          firstName: z.string(),
+          lastName: z.string(),
+          dateOfBirth: z.string(),
+          gender: z.enum(["male", "female", "other"]),
+          occupation: z.string(),
+          employmentStatus: z.enum(["employed", "self_employed", "unemployed", "student", "retired"]),
+          employerName: z.string().optional(),
+          monthlyIncome: z.number().optional(),
+          address: z.string(),
+          city: z.string(),
+          state: z.string(),
+          zipCode: z.string(),
+        })
+      )
+      .mutation(async ({ input }) => {
+        // TODO: Hash password and create user
+        // TODO: Create user profile with employment details
+        // TODO: Send verification email
+        return {
+          success: true,
+          message: "Registration successful. Please verify your email.",
+        };
+      }),
   }),
 
   // User profile management

@@ -19,6 +19,8 @@ import ReferralsPage from "./pages/Referrals";
 import SupportPage from "./pages/Support";
 import KycPage from "./pages/Kyc";
 import ProfilePage from "./pages/Profile";
+import RegisterPage from "./pages/Register";
+import OnboardingPage from "./pages/Onboarding";
 
 function ProtectedRoute({ component: Component }: { component: React.ComponentType }) {
   const { isAuthenticated, loading } = useAuth();
@@ -52,6 +54,8 @@ function Router() {
   return (
     <Switch>
       <Route path={"/"} component={Home} />
+      <Route path={"/register"} component={RegisterPage} />
+      <Route path={"/onboarding"} component={OnboardingPage} />
       
       {/* Protected routes wrapped in DashboardLayout */}
       {isAuthenticated && (
